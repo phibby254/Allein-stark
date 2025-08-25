@@ -1,1 +1,1 @@
-# Allein-stark
+# AlleinStark
